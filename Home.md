@@ -63,3 +63,9 @@ You can throw exceptions in code constructs that previously were not allowed bec
  - Expression-bodied 
 
 
+     `public static double Divide(int x, int y)`
+     `{`
+      `return y != 0 ? x % y : throw new DivideByZeroException();`
+     `}`
+     `var a = Divide(10, 0);`
+
