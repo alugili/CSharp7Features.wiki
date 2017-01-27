@@ -2,7 +2,6 @@
 
 ![C# 7 in Core](https://image-store.slidesharecdn.com/cb11a8b0-5547-4c67-82bd-5aae384673b9-original.png)
 
-
 ## Binary Literals & Digits Separators
 New langauge Syntax to improve readability for numeric constants.
 
@@ -97,7 +96,8 @@ A tuple is a data structure that has a specific number and sequence of Elements.
 - ValueTuple
 - Immutable
 
-**
+***
+
 ## Destruction
 
 Destruct an object to a tuple
@@ -111,4 +111,3 @@ Pattern matching (similar to a `switch` statement that works on the “shape” 
  - Constant patterns
  - Type patterns
  - Var patterns 
-
