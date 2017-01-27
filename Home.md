@@ -46,4 +46,12 @@ Nesting functions inside other functions to limit their scope and visibility.
 
 ***
 
+## Ref Returns
+
+    var array = new[] { 1, 2, 3, 4, 5};
+    ref int GetItem(int[] arrayParam, int index) => ref arrayParam[index];
+    ref int item = ref GetItem(array, 1);
+
+***
+
 
