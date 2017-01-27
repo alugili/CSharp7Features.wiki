@@ -24,6 +24,26 @@ Declare out variablie inline.
 
 ***
 
+## Local Functions
 
+Nesting functions inside other functions to limit their scope and visibility.
+
+ - Better performance
+ - Reduced memory pressure
+ 
+     `public static void BasicExample()`
+     `{`
+       `// Lambda Function`
+       `Action lambdaFun = () => Console.WriteLine("I'm Lambda");`
+       `lambdaFun.Invoke();`
+       `// Local Functions Basic`
+       `void EmptyLocalFunction()`
+       `{`
+         `Console.WriteLine("I'm Local");`
+       `};`
+       `EmptyLocalFunction();`
+     `}`
+
+***
 
 
