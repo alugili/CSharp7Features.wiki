@@ -60,8 +60,7 @@ You can throw exceptions in code constructs that previously were not allowed bec
  
  - Null coalescing expressions
  - Some lambda expressions
- - Expression-bodied 
-
+ - Expression-bodied
 
      `public static double Divide(int x, int y)`
      `{`
@@ -78,24 +77,8 @@ C # 6 expression-bodied members expanded
  - Constructors
  - Finalizers
  - Indexers
-
-    public class ExpressionMembersExample
-    {
-      private string text;
-
-      // Expression-bodied constructor
-      public ExpressionMembersExample(string text) => this.Text = text;
-
-      // Expression-bodied finalizer
-      ~ExpressionMembersExample() => Console.Error.WriteLine("Finalized!");
-
-      // Expression-bodied get / set accessors.
-      public string Text
-      {
-        get => text;
-        set => this.text = value ?? "Default Text";
-      }
-    }
+   See the code example!
 
 ***
 
+``
