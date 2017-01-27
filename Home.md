@@ -10,9 +10,19 @@ New langauge Syntax to improve readability for numeric constants.
     int hex = 0x1c_a0_41_fe;
     double real = 1_00.99_9e-1_000;
 
-
 ***
 
+## Out variables
+
+Declare out variablie inline.
+
+    public static void OutVarTest(string @int)
+    {
+      int.TryParse(@int, out int t);
+      Console.WriteLine(t);
+    }
+
+***
 
 
 
