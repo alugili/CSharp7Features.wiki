@@ -1,3 +1,19 @@
 #Welcome to the CSharp7Features wiki!
 
 ![C# 7 in Core](https://image-store.slidesharecdn.com/cb11a8b0-5547-4c67-82bd-5aae384673b9-original.png)
+
+
+## Binary Literals & Digits Separators
+New langauge Syntax to improve readability for numeric constants.
+
+    int binary = 0b1001_1010_1001_0100;
+    int hex = 0x1c_a0_41_fe;
+    double real = 1_00.99_9e-1_000;
+
+
+***
+
+
+
+
+
