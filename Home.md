@@ -81,4 +81,34 @@ C # 6 expression-bodied members expanded
 
 ***
 
-``
+## Generalized async return 
+
+Define custom return types on async methods
+
+ - ValueTask
+ - Designed for the very scenario 
+
+***
+
+## Tuples
+
+A tuple is a data structure that has a specific number and sequence of Elements.
+
+- ValueTuple
+- Immutable
+
+**
+## Destruction
+
+Destruct an object to a tuple
+
+***
+
+## Pattern Matching
+
+Pattern matching (similar to a `switch` statement that works on the “shape” of the data, for example its type, rather than just the value)
+
+ - Constant patterns
+ - Type patterns
+ - Var patterns 
+
