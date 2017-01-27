@@ -54,4 +54,12 @@ Nesting functions inside other functions to limit their scope and visibility.
 
 ***
 
+## Throw expressions
+
+You can throw exceptions in code constructs that previously were not allowed because throw was a statement.
+ 
+ - Null coalescing expressions
+ - Some lambda expressions
+ - Expression-bodied 
+
 
